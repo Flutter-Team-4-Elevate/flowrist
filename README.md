@@ -1,7 +1,7 @@
 # 🌸 Flowrist – Flower Delivery App
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151100.png" width="180" alt="Flowrist Forgot Password Screen"/>
+  <img src="https://github.com/Flutter-Team-4-Elevate/flowrist/blob/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20153110.png" width="500" alt="Flowrist Logo"/>
 </p>
 
 <h3 align="center">A Modern Flower Delivery Experience Built with Flutter 💐</h3>
@@ -24,29 +24,29 @@ Explore the Flowrist application through the following screenshots:
   <tr>
     <td align="center">
       <b>Forgot Password</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151100.png" width="220" alt="Forgot Password Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151100.png" width="300" alt="Forgot Password Screen"/>
     </td>
     <td align="center">
       <b>Login</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151526.png" width="220" alt="Login Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151526.png" width="300" alt="Login Screen"/>
     </td>
     <td align="center">
       <b>Home</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151602.png" width="220" alt="Home Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151602.png" width="300" alt="Home Screen"/>
     </td>
   </tr>
   <tr>
     <td align="center">
       <b>Profile</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151624.png" width="220" alt="Profile Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151624.png" width="300" alt="Profile Screen"/>
     </td>
     <td align="center">
       <b>Order Tracking</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151639.png" width="220" alt="Order Tracking Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151639.png" width="300" alt="Order Tracking Screen"/>
     </td>
     <td align="center">
       <b>Checkout</b><br/>
-      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151711.png" width="220" alt="Checkout Screen"/>
+      <img src="https://raw.githubusercontent.com/Flutter-Team-4-Elevate/flowrist/Hesham122-patch-1/assets/screenshots/Screenshot%202026-12-07%20151711.png" width="300" alt="Checkout Screen"/>
     </td>
   </tr>
 </table>
