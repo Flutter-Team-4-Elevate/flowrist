@@ -1,7 +1,7 @@
 # 🌸 Flowrist – Flower Delivery App
 
 \<p align="center">
-&#x20; \<img src="assets/screenshots/logo.png" width="140" alt="Flowrist Logo"/>
+&#x20; \<img src="assets/screenshots/Screenshot 2026-12-07 151100.png" width="140" alt="Flowrist Logo"/>
 \</p>
 
 \<h3 align="center">A Modern Flower Delivery Experience Built with Flutter 💐\</h3>
